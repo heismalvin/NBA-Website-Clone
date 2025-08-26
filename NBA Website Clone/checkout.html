@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>NBA Store</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='checkout.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><img src="image/logo-nba.svg" alt="NBA Logo"></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="watch.html">Watch</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="season-preview.html">Season Preview</a></li>
+                <li><a href="nba-cup.html">NBA Cup</a></li>
+                <li><a href="stats.html">Stats</a></li>
+                <li><a href="standings.html">Standings</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="players.html">Players</a></li>
+                <li><a href="store.html">Store</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="checkout-section">
+        <h1>Checkout</h1>
+        <div class="order-summary">
+            <h2>Order Summary</h2>
+            <p><strong>Product:</strong> <span id="product-name">LeBron James Jersey</span></p>
+            <p><strong>Price:</strong> <span id="product-price">$99.99</span></p>
+            <p><strong>Total:</strong> <span id="total-price">$99.99</span></p>
+        </div>
+        <div class="billing-info">
+            <h2>Billing Information</h2>
+            <form id="checkout-form" action="thankyou.html" method="POST">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="address">Shipping Address</label>
+                <input type="text" id="address" name="address" required>
+
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" required>
+
+                <label for="state">State/Province</label>
+                <input type="text" id="state" name="state" required>
+
+                <label for="zip">ZIP/Postal Code</label>
+                <input type="text" id="zip" name="zip" required>
+
+                <h2>Payment Information</h2>
+                
+                <label for="card-name">Name on Card</label>
+                <input type="text" id="card-name" name="card-name" required>
+
+                <label for="card-number">Card Number</label>
+                <input type="text" id="card-number" name="card-number" required>
+
+                <label for="exp-date">Expiration Date</label>
+                <input type="text" id="exp-date" name="exp-date" placeholder="MM/YY" required>
+
+                <label for="cvv">CVV</label>
+                <input type="text" id="cvv" name="cvv" required>
+
+                <button type="submit" class="checkout-button">Complete Purchase</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="watch.html">Watch</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>NBA Sections</h3>
+                <ul>
+                    <li><a href="players.html">Players</a></li>
+                    <li><a href="teams.html">Teams</a></li>
+                    <li><a href="standings.html">Standings</a></li>
+                    <li><a href="stats.html">Stats</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <ul class="social-icons">
+                    <li><a href="https://x.com/home"><img src="image/twitter logo.avif" alt="Twitter"></a></li>
+                    <li><a href="https://www.instagram.com/"><img src="image/instagran logo.avif" alt="Instagram"></a></li>
+                    <li><a href="https://web.facebook.com/profile.php?id=61563837551234"><img src="image/facebook logo.png" alt="Facebook"></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 NBA Website. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>NBA Games</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='games.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><img src="image/logo-nba.svg" alt="NBA Logo"></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="watch.html">Watch</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="season-preview.html">Season Preview</a></li>
+                <li><a href="nba-cup.html">NBA Cup</a></li>
+                <li><a href="stats.html">Stats</a></li>
+                <li><a href="standings.html">Standings</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="players.html">Players</a></li>
+                <li><a href="store.html">Store</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="game-filters">
+        <h2>Filter Games</h2>
+        <div class="filter-options">
+            <label for="team-select">Select Team:</label>
+            <select id="team-select">
+                <option value="all">All Teams</option>
+                <option value="lakers">Lakers</option>
+                <option value="warriors">Warriors</option>
+                <option value="bucks">Bucks</option>
+            </select>
+    
+            <label for="date-select">Select Date:</label>
+            <input type="date" id="date-select">
+    
+            <label for="status-select">Game Status</label>
+            <select id="status-select">
+                <option value="all">All</option>
+                <option value="live">Live</option>
+                <option value="upcoming">Upcoming</option>
+                <option value="finished">Finished</option>
+            </select>
+    
+            <button class="filter-button">Filter</button>
+        </div>
+    </section>
+    <section class="upcoming-games">
+        <h2>Upcoming Games</h2>
+        <div class="game-list">
+            <div class="game-card">
+                <p class="game-date">October 25, 2024</p>
+                <div class="teams">
+                    <p><strong>Lakers</strong> vs <strong>Warriors</strong></p>
+                </div>
+                <p class="game-time">8:00 PM ET</p>
+            </div>
+    
+            <div class="game-card">
+                <p class="game-date">October 26, 2024</p>
+                <div class="teams">
+                    <p><strong>Bucks</strong> vs <strong>Celtics</strong></p>
+                </div>
+                <p class="game-time">7:00 PM ET</p>
+            </div>
+        </div>
+    </section>
+    <section class="live-games">
+        <h2>Live & Recent Games</h2>
+        <div class="game-list">
+            <div class="game-card live">
+                <p class="game-date">Live</p>
+                <div class="teams">
+                    <p><strong>Lakers</strong> 102 - <strong>Warriors</strong> 98</p>
+                </div>
+            </div>
+            <div class="game-card finished">
+                <p class="game-date">October 20, 2024</p>
+                <div class="teams">
+                    <p><strong>Bucks</strong> 110 - <strong>Celtics</strong> 105</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="watch.html">Watch</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>NBA Sections</h3>
+                <ul>
+                    <li><a href="players.html">Players</a></li>
+                    <li><a href="teams.html">Teams</a></li>
+                    <li><a href="standings.html">Standings</a></li>
+                    <li><a href="stats.html">Stats</a></li>
+                </ul>
+            </div>
+    
+
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <ul class="social-icons">
+                    <li><a href="https://x.com/home"><img src="image/twitter logo.avif" alt="Twitter"></a></li>
+                    <li><a href="https://www.instagram.com/"><img src="image/instagran logo.avif" alt="Instagram"></a></li>
+                    <li><a href="https://web.facebook.com/profile.php?id=61563837551234"><img src="image/facebook logo.png" alt="Facebook"></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 NBA Website. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

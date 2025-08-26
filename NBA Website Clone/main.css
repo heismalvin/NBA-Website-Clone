@@ -1,0 +1,302 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-family: Arial, sans-serif; 
+}
+
+header {
+    background-color: #000000;
+    padding: 10px 0; 
+    margin: 0; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease-in-out; 
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    color: #ff4500; 
+    transition: all 0.3s ease; 
+}
+
+.logo img {
+    height: 40px; 
+    width: auto;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+}
+
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column; 
+        align-items: center; 
+    }
+
+    nav ul li {
+        margin: 10px 0; 
+    }
+
+    nav ul li a {
+        font-size: 16px; 
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px; 
+    }
+
+    nav ul li a {
+        font-size: 14px; 
+    }
+
+    .logo img {
+        height: 30px; 
+    }
+}
+
+.intro {
+    position: relative;
+    height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -1; 
+}
+
+.intro-content {
+    position: relative;
+    z-index: 1; 
+    background-color: rgba(0, 0, 0, 0.5); 
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.intro-content h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.intro-content p {
+    font-size: 20px;
+    margin: 10 10px;
+}
+
+.cta-button {
+    background-color: #ff4500;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #ff6500;
+}
+
+
+.latest-news {
+    padding: 50px 20px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.latest-news h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.news-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.news-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.news-item h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.news-item p {
+    font-size: 16px;
+}
+
+.trending-players {
+    padding: 50px 20px;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/046/531/399/non_2x/basketball-player-holding-ball-man-holding-basketball-black-color-silhouette-solid-white-background-vector.jpg");
+    text-align: center;
+    background-size: cover;
+}
+
+.trending-players h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+    color: rgb(237, 218, 98);
+}
+
+.players-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.player-card {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+}
+
+.player-card img {
+    width: 100%;
+    border-radius: 10px;
+    height: 60vh;
+    padding-bottom: 10px;
+}
+
+.player-card h3 {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.player-card p {
+    font-size: 16px;
+    color: #666666;
+}
+
+footer {
+    background-color: #000000;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.footer-column {
+    width: 30%; 
+    margin-bottom: 20px;
+}
+
+.footer-column h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ff4500; 
+    padding-bottom: 5px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin: 10px 0;
+}
+
+.footer-column ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #ff4500;
+}
+
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+.social-icons li {
+    margin: 0 10px;
+}
+
+.social-icons img {
+    width: 30px;
+    transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1); 
+}
+
+
+.footer-bottom {
+    background-color: #3a3a3a;
+    padding: 10px 0;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+
+@media (max-width: 768px) {
+    .footer-column {
+        width: 100%; 
+        text-align: center;
+    }
+}
+
+
+

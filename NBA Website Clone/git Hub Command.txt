@@ -1,0 +1,26 @@
+git config --global user.mail "efomahogaga@gmail.com.com"
+git config --global user.name "heismalvin2"
+
+git init
+git add README.md
+git status
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/heismalvin2/Realto.git
+git push -u origin main
+
+
+
+
+echo "# Realto" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/heismalvin2/Realto.git
+git push -u origin main
+
+
+pw hehismalvin2 github
+87aiaixix1044
